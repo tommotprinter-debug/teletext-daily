@@ -1,198 +1,229 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T13:02:11.824Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T13:36:42.907Z",
   "edition": "live-local-summary",
   "freshPages": 5,
-  "articleExtractStories": 11,
-  "rssClusterStories": 14,
-  "resolvedPublisherUrls": 11,
+  "articleExtractStories": 6,
+  "rssClusterStories": 19,
+  "resolvedPublisherUrls": 6,
   "meaningfulSummaryStories": 25,
   "mismatchedExtractStories": 0,
   "badBoilerplateStories": 0,
   "categoryStatus": {
     "200": "fresh-mixed",
     "300": "fresh-mixed",
-    "400": "fresh-rss-cluster",
+    "400": "fresh-mixed",
     "500": "fresh-mixed",
-    "600": "fresh-article-extract"
+    "600": "fresh-rss-cluster"
   },
   "categories": {
     "200": [
       {
-        "title": "Gwynedd Polish Village manager honoured by President of Poland",
-        "summary": "Gwynedd Polish Village manager honoured by President of Poland. This item is currently reported by Wales 247; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
-        "body": "Gwynedd Polish Village manager honoured by President of Poland. This item is currently reported by Wales 247; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: Wales 247. Open the original source link for the publisher's complete report.",
+        "title": "Southern Poland wind warning: gusts up to 90 km/h today",
+        "summary": "Travel Orange wind warning in southern Poland: gusts up to 90 km/h and blowing snow may disrupt travel for visitors Poland’s IMGW-PIB warns of strong southerly winds in parts of the south from 8 p.m. on January 1 until 9 a.m. on January 2.",
+        "body": "Travel Orange wind warning in southern Poland: gusts up to 90 km/h and blowing snow may disrupt travel for visitors Poland’s IMGW-PIB warns of strong southerly winds in parts of the south from 8 p.m. on January 1 until 9 a.m. on January 2. Orange warning in southern Poland: strong wind and snowdrifts may hinder travel The Polish meteorological institute IMGW-PIB has issued an orange warning for strong wind for parts of the south of the country, valid from January 1, 2027, at 8:00 PM until January 2, at 9:00 AM local time. Meteorologists predict wind from southern directions with an average speed of up to 45 km/h, with gusts of up to 90 km/h. Recommendations for safe travel According to the safety guidelines of the Polish State Fire Service, drivers during strong wind should reduce speed and be especially cautious when exiting forested areas or from behind buildings, where they may be surprised by strong gusts.",
         "whyItMatters": "Political decisions can change regulation, public spending, security policy, and the business environment.",
-        "source": "Wales 247",
-        "url": "https://www.wales247.co.uk/gwynedd-polish-village-manager-honoured-by-president-of-poland",
-        "publishedAt": "Thu, 31 Dec 2026 08:49:25 GMT",
+        "source": "KarloBag.eu",
+        "url": "https://karlobag.eu/en/travel/orange-wind-warning-in-southern-poland-gusts-up-to-90-km-h-and-blowing-snow-may-gbghw/",
+        "publishedAt": "Fri, 01 Jan 2027 09:23:27 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWFpYVE5ZeGs4NUZiQTFjemFIM0kxVzQyY2JqQlkxeG1wNDlwUzJVYVZLRHhva1l0akk2U1B5bEprQkhNVEgxb29YR25qeHotQkVmRjNjX0VrZmsxTmtSUW1NSndUUW5hUFdMMzZEUkt5Z0Z1ekxTa1VMUDBzZklCUndUNEV2TE5mRmFKbnhsOVhPSms?oc=5",
-        "decoderResolved": true,
-        "summaryMethod": "rss-cluster",
-        "publisherUrlResolved": false,
-        "coverageSources": [
-          "Wales 247"
-        ]
-      },
-      {
-        "title": "Latvia courts Polish crypto firms while Poland’s MiCA law stays stuck",
-        "summary": "Latvia courts Polish crypto firms while Poland’s MiCA law stays stuck. This item is currently reported by Crypto Briefing; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
-        "body": "Latvia courts Polish crypto firms while Poland’s MiCA law stays stuck. This item is currently reported by Crypto Briefing; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: Crypto Briefing. Open the original source link for the publisher's complete report.",
-        "whyItMatters": "Political decisions can change regulation, public spending, security policy, and the business environment.",
-        "source": "Crypto Briefing",
-        "url": "https://cryptobriefing.com/latvia-courts-polish-crypto-firms-mica/",
-        "publishedAt": "Thu, 31 Dec 2026 12:36:41 GMT",
-        "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwelFvYV94OGRWeVFtakg1ZTNzcGk5MFRfeTE3TEEyTTFqSUNyR2M3NHVOSjRheG80S2I0M3ppUFlVeTNmcWlWa0hCMXczUUQxRHBGRWVUWnpPSWNjWHc0MHFNejgzdkRrM3pUb0VXS215a1dl?oc=5",
-        "decoderResolved": true,
-        "summaryMethod": "rss-cluster",
-        "publisherUrlResolved": false,
-        "coverageSources": [
-          "Crypto Briefing"
-        ]
-      },
-      {
-        "title": "Polish woman bridges Japan-Poland links at Fukui Prefecture museum",
-        "summary": "Polish woman bridges Japan-Poland links at Fukui Prefecture museum. This item is currently reported by Japan Wire by Kyodo News; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
-        "body": "Polish woman bridges Japan-Poland links at Fukui Prefecture museum &nbsp;&nbsp; Japan Wire by Kyodo News Polish woman bridges Japan-Poland links at Fukui Prefecture museum &nbsp;&nbsp; 毎日新聞",
-        "whyItMatters": "Political decisions can change regulation, public spending, security policy, and the business environment.",
-        "source": "Japan Wire by Kyodo News",
-        "url": "https://english.kyodonews.net/articles/-/95926",
-        "publishedAt": "Thu, 31 Dec 2026 00:05:00 GMT",
-        "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JTnljVlpvVlAzVTlCNjF0VjNXbmFQdWJ1eXBjS2dBNGxBOVNNREFMb2JVamQxSXZtaUpYd1RpS3ZPOGtjdG9OVGRpNjlpSk1DU3B2WjJRWDBRZw?oc=5",
-        "decoderResolved": true,
-        "summaryMethod": "rss-cluster",
-        "publisherUrlResolved": false,
-        "coverageSources": [
-          "Japan Wire by Kyodo News",
-          "毎日新聞"
-        ]
-      },
-      {
-        "title": "Much more needed to protect Poland’s skies: A review of Polish military aviation in 2026",
-        "summary": "WIADOMOŚCI ANALIZA Much more needed to protect Poland’s skies: A review of Polish military aviation in 2026 Maciej Szopa 31 December 2026, 06:00 7 min. As a result, almost every incursion into Polish airspace now prompts a response not only from a pair of Polish quick reaction alert aircraft but also from a pair of allied aircraft, usually Gripens, Typhoons or F-35s.",
-        "body": "WIADOMOŚCI ANALIZA Much more needed to protect Poland’s skies: A review of Polish military aviation in 2026 Maciej Szopa 31 December 2026, 06:00 7 min. Maciej Szopa/Defence24 The year 2026 goes down in the history of Polish military aviation as a year marked by several significant developments. The first aircraft arrived in Poland in May, whilst the official welcoming ceremony, accompanied by a flypast over Poland’s largest cities by the first pair of aircraft, took place in June. As a result, almost every incursion into Polish airspace now prompts a response not only from a pair of Polish quick reaction alert aircraft but also from a pair of allied aircraft, usually Gripens, Typhoons or F-35s.",
-        "whyItMatters": "Political decisions can change regulation, public spending, security policy, and the business environment.",
-        "source": "Defence24.com",
-        "url": "https://defence24.com/armed-forces/much-more-needed-to-protect-polands-skies-a-review-of-polish-military-aviation-in-2026",
-        "publishedAt": "Thu, 31 Dec 2026 05:00:02 GMT",
-        "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM3pmcHQ0czFVLXkycUZibV9PQUZZbzNITlh2V1VBZGpjOTFVa0hsUW54UF92YVo3cXlsS2dJb0pWajRmQlFRbVhraVZ4TW96ZnhSalEzcXI0UEltTVNncEF5ZkttSEJaQzRMREJtei05cjFrN2ZBdmdWZExJUWd5OHRDcUlET093VUtxc1JTRnlSOVJldXBISzVHUVl5emJMenFheTF1UkhhTDFjMnVpRlFtbVhvVGVGOGcwWTFR?oc=5",
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHRKc252ZDVzejNyamI0WVh2SlRvbFJlVERHU2dEZzBUR2xKRDBaWnh3amEzT01sbkFDR3JBZlAwWGMybndGb3dad2NfRTNaTVZSVnJZYWhGNloxUDlNYVJ1dFhNZnp1dm82SUxLbU55bnhnYUpzTTRVS1NVbmFMZFVlOVNJVy0xcVVtai1IYmpTLXlLbWx2UF9zOVAwMVBkaHMxcTAzUUxJVUt1M2R0VE14UEFMTHc?oc=5",
         "decoderResolved": true,
         "summaryMethod": "article-extract",
         "publisherUrlResolved": true,
-        "extractedTextChars": 9044,
-        "publisherTitle": "Much more needed to protect Poland’s skies: A review of Polish military aviation in 2026",
+        "extractedTextChars": 3843,
+        "publisherTitle": "Southern Poland wind warning: gusts up to 90 km/h today",
         "titleMatchScore": 1
       },
       {
-        "title": "Polish deputy minister leaves government after losing appeal against lawsuit",
-        "summary": "Polish deputy minister leaves government after losing appeal against lawsuit Dec 30, 2026 | Business , Law , Politics Keep our news free from paywalls by making a donation to support our work! A Polish deputy foreign minister, Władysław Teofil Bartoszewski, has left the government after losing his appeal against a ruling ordering him to repay 13.2 million zloty (€3 million) that he was accused of misappropriating.",
-        "body": "Polish deputy minister leaves government after losing appeal against lawsuit Dec 30, 2026 | Business , Law , Politics Keep our news free from paywalls by making a donation to support our work! A Polish deputy foreign minister, Władysław Teofil Bartoszewski, has left the government after losing his appeal against a ruling ordering him to repay 13.2 million zloty (€3 million) that he was accused of misappropriating. Previously, in 2004, Bartoszewski was entrusted with managing the assets of art collector and philanthropist Andrzej Ciechanowiecki, who was Bartoszewski’s godfather and a friend of his late father, Władysław Bartoszewski, a former Polish resistance fighter, Auschwitz prisoner, and later foreign minister. A Polish deputy foreign minister, Władysław Teofil Bartoszewski, has been charged with misappropriating millions of zloty entrusted to him and preventing recovery of the money.",
+        "title": "Latvia Draws Polish Crypto Firms as Poland's MiCA Deadlock Drags On",
+        "summary": "Latvia Draws Polish Crypto Firms as Poland's MiCA Deadlock Drags On. This item is currently reported by Yahoo Finance; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "Latvia Draws Polish Crypto Firms as Poland's MiCA Deadlock Drags On. This item is currently reported by Yahoo Finance; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: Yahoo Finance. Open the original source link for the publisher's complete report.",
         "whyItMatters": "Political decisions can change regulation, public spending, security policy, and the business environment.",
-        "source": "Notes From Poland",
-        "url": "https://notesfrompoland.com/2026/12/30/polish-deputy-minister-leaves-government-after-losing-appeal-against-lawsuit/",
-        "publishedAt": "Wed, 30 Dec 2026 11:23:48 GMT",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/latvia-draws-polish-crypto-firms-154300229.html",
+        "publishedAt": "Thu, 31 Dec 2026 15:43:00 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVzNGVXFOcFFjdlhpaHR2SVp4dGVyN1l0Ym1EeWZtNVZNXzd5QjlKTklRUHVzQ1pHalZNT1B2Sm1pa0F6c01zN2xyb0dLVWVXLS1YUGNoOEQtX3JrbFZRcXc5TWxQTmQzeTF2cS1KV01STGdRM2toSWx6Y3dIZF9pWVNJTzJKM29RX3JTYjZhVFliMVUyVVJweWl3OVVHR1NLREYyQzgwTnZEaGJwek9SY1d2WDdUREU?oc=5",
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQko4SmFtYlhnYWlFeXE0YU5panZYNEY1Q2ZTbHBhbXd1enNxMUQwSzFKWGxoNkJNdmdxcUcyNkk1NEJoTlZtNnRhdnZXbVg3MGtwNThraENUd3NzakFNZGdpU1BZUVIxbzhsam9fTWJlb3huVXlDa3RJQTZuSk52a3U4WFR6Mm5nVWJrSDIzUUtHZEh6MmFVMkZ5bmVRZw?oc=5",
+        "decoderResolved": true,
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "Yahoo Finance"
+        ]
+      },
+      {
+        "title": "France, Italy and Poland will vote in 2027 with European support for Ukraine under debate",
+        "summary": "France, Italy and Poland will vote in 2027 with European support for Ukraine under debate. This item is currently reported by Demócrata; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "France, Italy and Poland will vote in 2027 with European support for Ukraine under debate. This item is currently reported by Demócrata; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: Demócrata. Open the original source link for the publisher's complete report.",
+        "whyItMatters": "Political decisions can change regulation, public spending, security policy, and the business environment.",
+        "source": "Demócrata",
+        "url": "https://www.democrata.es/en/international/france-italy-and-poland-will-vote-in-2027-with-european-support-for-ukraine-under-debate/",
+        "publishedAt": "Fri, 01 Jan 2027 07:56:34 GMT",
+        "aiSummary": false,
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLWF6R2w5RDdwYkZnMUlNNExTM0VqeEhxUGNyVTIxZ3ZGQVVzT1VWMUJsSDBSdEppc3hUTGtCX29GYlFxNDdub0JVd1NiX3ZPMVhKVTA3MXVpUVY3c29JV09vR1hOUTB0OTBzWmRsOFhIQXExTDY2ZFlkdnhIa2VsNmhWQlQtZmRadjdXWC1NZXlMaW02WGZ1d2FPem1panhublVuTnRUbk9yWUwxSV9yZW1abEMzRkJRMkRlbFpoaEtidXpoY3Nab0d4b9IB0AFBVV95cUxQdy1qZWlIUmhKeWRvNHdMdHdTVWlpd1lPWkl0a1M4SW10anVYdXFjRnZtNDZQZThKSnhVdFRreG5GbVNOSmZKZ1ZxbHFOakU1Rms1NXZ0YjdlVXhydmQxVEtfa1MxTnJfM2hPM1JKU0l2Q2otdzhlbEtTTFpYOXl5NzE2aW0xemJpaWxhTXc3VE94elpPT1o4Z29uUWx2dnEwUWRQdk5oX2UtbWF2bmdPYlZsZ1QtdTBsTWJuY2k3NEc4S2FfaTJOSU91d2lVbXI3?oc=5",
+        "decoderResolved": true,
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "Demócrata"
+        ]
+      },
+      {
+        "title": "Polish Foreign Minister Says NATO's 30-Year Rollback Would Require Russia to Return Ukraine's Warheads",
+        "summary": "Polish Foreign Minister Says NATO's 30-Year Rollback Would Require Russia to Return Ukraine's Warheads. This item is currently reported by 매일경제; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "Polish Foreign Minister Says NATO's 30-Year Rollback Would Require Russia to Return Ukraine's Warheads &nbsp;&nbsp; 매일경제",
+        "whyItMatters": "Political decisions can change regulation, public spending, security policy, and the business environment.",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/en/world/12247668",
+        "publishedAt": "Fri, 01 Jan 2027 02:29:35 GMT",
+        "aiSummary": false,
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRa1dtWHpvOEE4MW9ObmNBS1dGSGRWOTZOeklmajZZM2trSDBXQktZYjJwRzl3dHhYdDItbkloMEx1WnhaSTdfVGdaYldGajg?oc=5",
+        "decoderResolved": true,
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "매일경제"
+        ]
+      },
+      {
+        "title": "Poland has limited the number of permits for international road transport issued to Ukrainian companies",
+        "summary": "News World Poland has limited the number of permits for international road transport issued to Ukrainian companies UA NEWS 01 January 2027 13:37 --> Effective January 1, 2027, Poland has reduced the number of ECMT permits for international road freight transport issued to companies from third countries, including Ukraine .",
+        "body": "News World Poland has limited the number of permits for international road transport issued to Ukrainian companies UA NEWS 01 January 2027 13:37 --> Effective January 1, 2027, Poland has reduced the number of ECMT permits for international road freight transport issued to companies from third countries, including Ukraine . “In connection with the European Commission’s decision to extend the Agreement between the EU and Ukraine on road freight transport—a decision with which Poland and the Visegrad Group countries disagree— we have decided to limit, effective January 1, 2027, the number of ECMT permits for international road freight transport for carriers from third countries, including Ukraine,” Bukowiec wrote. As Jan Buczek, president of the Association of International Road Carriers of Poland, explained in a comment to RMF24, limiting the number of such permits will help regulate foreign carriers’ access to the Polish transport market.",
+        "whyItMatters": "Political decisions can change regulation, public spending, security policy, and the business environment.",
+        "source": "UA.NEWS",
+        "url": "https://ua.news/en/world/polshcha-obmezhila-kilkist-dozvoliv-na-mizhnarodni-avtoperevezennia-dlia-ukrayinskikh-kompanii",
+        "publishedAt": "Fri, 01 Jan 2027 11:52:12 GMT",
+        "aiSummary": false,
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTEJHWWpBX3ZZMHRxanRMcDc4UkJTZV94eUFjYklVQTF0aVotbW56WEhpdnM4M3NYM3pfaDB0bC1xams1VUFUcGQ2M1BPNVlqOHZGb3JzSkJOcGlBcUp3WnBheUtFSlRqUU5Xc0Z3TDVIazktRklvRzZLellCb0RkNUwtemh6bEVUdm9xM2pNUTF5Z1B6ampTNFdtdFpNX2VvdTNoV1Ewckt3aUNHWWlWV2pNd3RxYWJWUWZ3?oc=5",
         "decoderResolved": true,
         "summaryMethod": "article-extract",
         "publisherUrlResolved": true,
-        "extractedTextChars": 4973,
-        "publisherTitle": "Polish deputy minister leaves government after losing appeal against lawsuit",
+        "extractedTextChars": 3617,
+        "publisherTitle": "Poland has limited the number of permits for international road transport issued to Ukrainian companies",
         "titleMatchScore": 1
       }
     ],
     "300": [
       {
-        "title": "Latvia courts Polish crypto firms while Poland’s MiCA law stays stuck",
-        "summary": "Latvia courts Polish crypto firms while Poland’s MiCA law stays stuck. This item is currently reported by Crypto Briefing; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
-        "body": "Latvia courts Polish crypto firms while Poland’s MiCA law stays stuck. This item is currently reported by Crypto Briefing; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: Crypto Briefing. Open the original source link for the publisher's complete report.",
+        "title": "Walking Into This Milwaukee Polish Market Feels Like A Trip To Poland, Pierogi And Homemade Soups Included",
+        "summary": "Wisconsin Walking Into This Milwaukee Polish Market Feels Like A Trip To Poland, Pierogi And Homemade Soups Included Ethan Mueller December 31, 2026 10 min read Follow us on Google Walking Into This Milwaukee Polish Market Feels Like A Trip To Poland, Pierogi And Homemade Soups Included Some grocery runs are about milk and eggs.",
+        "body": "Wisconsin Walking Into This Milwaukee Polish Market Feels Like A Trip To Poland, Pierogi And Homemade Soups Included Ethan Mueller December 31, 2026 10 min read Follow us on Google Walking Into This Milwaukee Polish Market Feels Like A Trip To Poland, Pierogi And Homemade Soups Included Some grocery runs are about milk and eggs. A Corner of Poland on Howell Avenue © Wioletta’s Polish Market, Milwaukee, WI The address to save is 3955 S Howell Ave, Milwaukee, WI 53207, and the place waiting there is Wioletta’s Polish Market. Pierogi in Every Variety © Wioletta’s Polish Market, Milwaukee, WI Pierogi lovers rarely leave empty-handed, and for good reason. Soup by the Pint © Wioletta’s Polish Market, Milwaukee, WI Homemade soup might be the quiet superstar of this store.",
         "whyItMatters": "Business developments can affect investment, demand, financing conditions, and corporate decisions.",
-        "source": "Crypto Briefing",
-        "url": "https://cryptobriefing.com/latvia-courts-polish-crypto-firms-mica/",
-        "publishedAt": "Thu, 31 Dec 2026 12:36:41 GMT",
+        "source": "Fast Food Club",
+        "url": "https://fastfoodclub.com/p/walking-into-this-milwaukee-polish-market-feels-like-a-trip-to-poland-pierogi-and-homemade-soups-included/",
+        "publishedAt": "Thu, 31 Dec 2026 14:02:00 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwelFvYV94OGRWeVFtakg1ZTNzcGk5MFRfeTE3TEEyTTFqSUNyR2M3NHVOSjRheG80S2I0M3ppUFlVeTNmcWlWa0hCMXczUUQxRHBGRWVUWnpPSWNjWHc0MHFNejgzdkRrM3pUb0VXS215a1dl?oc=5",
-        "decoderResolved": true,
-        "summaryMethod": "rss-cluster",
-        "publisherUrlResolved": false,
-        "coverageSources": [
-          "Crypto Briefing"
-        ]
-      },
-      {
-        "title": "CEE ECONOMY-Poland's inflation ticks up to 3.2%, with no signs of energy spillover",
-        "summary": "CEE ECONOMY-Poland's inflation ticks up to 3.2%, with no signs of energy spillover. This item is currently reported by marketscreener.com; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
-        "body": "CEE ECONOMY-Poland's inflation ticks up to 3.2%, with no signs of energy spillover. This item is currently reported by marketscreener.com; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: marketscreener.com. Open the original source link for the publisher's complete report.",
-        "whyItMatters": "Business developments can affect investment, demand, financing conditions, and corporate decisions.",
-        "source": "marketscreener.com",
-        "url": "https://www.marketscreener.com/news/cee-economy-poland-s-inflation-ticks-up-to-3-2-with-no-signs-of-energy-spillover-ce7959d9d881f22c",
-        "publishedAt": "Thu, 31 Dec 2026 09:43:11 GMT",
-        "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOTdZaERVOTNQT3ZWbFVSaEhYUmhybGdUXzAtaXpwa2htdFk2VWlkSVF0aEdaYmZJMXNkOUNXb1pCLVBhOFk1WU15V0RFZkNNLVNtakVnVVBKeXlVUG1Vby0yNnFPdW93SUlxTnRMRXpTRk5hT2ZCc0I5bDNPOF9qTXlNY2htcThyWDBnUFBvekY0QzB5VmRnTjNmUm51dlZIRVI5aTdwc2lMUVZnd3FGY01IS2JwV2FDeDItdVg3TnctQVNaQUJKVVVLVzRqdw?oc=5",
-        "decoderResolved": true,
-        "summaryMethod": "rss-cluster",
-        "publisherUrlResolved": false,
-        "coverageSources": [
-          "marketscreener.com"
-        ]
-      },
-      {
-        "title": "Poland overtakes Ukraine as market for Norwegian fresh trout",
-        "summary": "Market – December 31, 2026 Poland overtakes Ukraine as market for Norwegian fresh trout Photo: Jason du Pont/Flickr Exports to Poland increased by 68% in 2026 despite a decline in overall Norwegian fresh trout shipments.",
-        "body": "Market – December 31, 2026 Poland overtakes Ukraine as market for Norwegian fresh trout Photo: Jason du Pont/Flickr Exports to Poland increased by 68% in 2026 despite a decline in overall Norwegian fresh trout shipments. Norwegian exports of fresh whole farmed trout to Poland reached 12,998 tonnes in the first 52 weeks of 2026, up from 7,733 tonnes in the corresponding period last year, according to figures from the Norwegian Seafood Council . Poland now accounts for 21.2% of Norwegian fresh whole farmed trout exports, compared with 11.3% a year earlier. Poland's growth follows a substantial increase in Norwegian trout imports in 2025, when shipments across all trout product categories more than doubled.",
-        "whyItMatters": "Business developments can affect investment, demand, financing conditions, and corporate decisions.",
-        "source": "Salmon Business",
-        "url": "https://www.salmonbusiness.com/poland-overtakes-ukraine-as-market-for-norwegian-fresh-trout/",
-        "publishedAt": "Thu, 31 Dec 2026 06:27:18 GMT",
-        "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRjFub281UlhDNjNtNldhZXBGa2QzNGZuTUZtXzlQbzY1MFB0TjVGdkFobmVuWWE4NGxiRDgxR20tLThETlRZenQ1ZUkzT0p1YkZqOVE5TUdrXzAwd2NaV0xaSlFoNUxiVERoRWdSY1NrOW5XNDZvNWhWU2ZMXzYtaWJHUzJkaTZBM1RnelJwMzJ1SjRDS3VB?oc=5",
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN3BHYzlQanE1bUVnRjFWU3JYOWVuYUV3STRDZ3VEU05LdkxNZ3VxT3Y1aTlUZlRrODlfTDR3QkVCclQzamJEcExoLTZFMVk1NzlvZlYyZm9vT0Y0LXNLMjJvY1JuNnptSF9WNW1MZDhCbkZtbHgyaUVadUhMeF9XVDY3UzZMMXdXd3N3Y2owMmc0ZWZ0c080LTQzVjM3MWF2eTVMSnl5VGxtdENoc05fWjFtTFBXSE1TVFAtV1NTRUhWTlhod3NOTEx6ajFpdw?oc=5",
         "decoderResolved": true,
         "summaryMethod": "article-extract",
         "publisherUrlResolved": true,
-        "extractedTextChars": 1629,
-        "publisherTitle": "Poland overtakes Ukraine as market for Norwegian fresh trout | Salmon Business",
+        "extractedTextChars": 11698,
+        "publisherTitle": "Walking Into This Milwaukee Polish Market Feels Like A Trip To Poland, Pierogi And Homemade Soups Included",
         "titleMatchScore": 1
       },
       {
-        "title": "Inflation in Poland rises to 3.2% in December as food prices jump 1.1% in a month",
-        "summary": "Inflation in Poland rises to 3.2% in December as food prices jump 1.1% in a month. This item is currently reported by CEO Magazyn; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
-        "body": "Inflation in Poland rises to 3.2% in December as food prices jump 1.1% in a month. This item is currently reported by CEO Magazyn; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: CEO Magazyn. Open the original source link for the publisher's complete report.",
+        "title": "Bydgoszcz Airport generates 1.900 billion zlotys in the Polish economy",
+        "summary": "The Bydgoszcz airport generates an indirect impact of 1.9 billion zlotys on the Polish economy and supports nearly 19,000 jobs in the region, according to the report on the impact of Polish airports on the regions by the TOR economic advisory team, published in 2025.",
+        "body": "The Bydgoszcz airport generates an indirect impact of 1.9 billion zlotys on the Polish economy and supports nearly 19,000 jobs in the region, according to the report on the impact of Polish airports on the regions by the TOR economic advisory team, published in 2025. The document acknowledges the airport's negative financial results, which in previous years recorded losses of about 10 million zlotys annually, to which several million more per year in airline advertising were added. The total impact of Polish airports was put at 57.9 billion zlotys in 2024, of which 48.2 billion correspond to the catalytic effect, approximately 80% of the total. New terminals inspired by pine trees and airplane wings 🌲 The conceptual architectural project for Bydgoszcz Airport, presented in 2026, proposes a new terminal inspired by the pine forests surrounding the airport; the design seeks to represent the local landscape and replace the existing building with a larger and more modern one.",
         "whyItMatters": "Business developments can affect investment, demand, financing conditions, and corporate decisions.",
-        "source": "CEO Magazyn",
-        "url": "https://ceo.com.pl/en/poland-inflation-december-2026-food-energy-fuel-prices-63661/",
-        "publishedAt": "Thu, 31 Dec 2026 09:53:40 GMT",
+        "source": "Foro3D",
+        "url": "https://foro3d.com/en/2027/enero/bydgoszcz-airport-generates-1900-billion-zlotys-in-the-polish-economy.html",
+        "publishedAt": "Fri, 01 Jan 2027 06:16:06 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNExCZkdlbXFBa3hOS3dCQ3FsSG1Dd2tMbmFDVVVEcGpVWkYzeTI4RXBfa0VrZjJDVkdEc1RFeG1wanVRZFJpZzZ6YVAxUW5BZkRMYnljU2tndk9zcXJfY2VLc2FmdWtwWkg2U2ZOQUVJYThuTzdjbHlMMmx4MXIxcHJlTnMycFdCbEFr?oc=5",
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLW1yNEJ5eDNwZ1k5OUNvR01pNnVabUhndEpxZWhnb0Q3bnhpSzV6cHVzd1QzZ0p2YWpOU3JnYlVramFtQUgzTEJmV0lqM2Y4TFpnNjQ2YXB1Zk1ubTQtdmJOVXhMa2xZOUlWUE9VZ1oxWkFmbDV6MkcyeWI4RGk4T01HWk1zYzczNklBclpQbjJYako0bXJqQ2QxX3g4WVUycEVvWDg2eDYyVW8?oc=5",
+        "decoderResolved": true,
+        "summaryMethod": "article-extract",
+        "publisherUrlResolved": true,
+        "extractedTextChars": 2565,
+        "publisherTitle": "Bydgoszcz Airport generates 1.900 billion zlotys in the Polish economy",
+        "titleMatchScore": 1
+      },
+      {
+        "title": "Managing Body of a Polish Company: Who Is Liable",
+        "summary": "Managing Body of a Polish Company: Who Is Liable. This item is currently reported by Kancelaria Prawna Skarbiec; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "Managing Body of a Polish Company: Who Is Liable. This item is currently reported by Kancelaria Prawna Skarbiec; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: Kancelaria Prawna Skarbiec. Open the original source link for the publisher's complete report.",
+        "whyItMatters": "Business developments can affect investment, demand, financing conditions, and corporate decisions.",
+        "source": "Kancelaria Prawna Skarbiec",
+        "url": "https://kancelaria-skarbiec.pl/en/liability-of-members-of-the-managing-body/",
+        "publishedAt": "Fri, 01 Jan 2027 10:54:45 GMT",
+        "aiSummary": false,
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV2NSTTZvR0JJZmw2c3dzVUk4LTQ1QnVqdGdVWkg2c2l2TEdxQ2p2djZ4T1dPWHgxMF9XYTM4bHpMUFVhRHF5RE1wQjE3aTBsSkFUc3VfelExVnVnZUx0YUhERlhSYlZJajlhaWtfUXRFNEQ5LTYtNGx3dGN0eUw2aDln?oc=5",
         "decoderResolved": true,
         "summaryMethod": "rss-cluster",
         "publisherUrlResolved": false,
         "coverageSources": [
-          "CEO Magazyn"
+          "Kancelaria Prawna Skarbiec"
         ]
       },
       {
-        "title": "Annual inflation in Poland stood at 3.2% in December — RMF24",
-        "summary": "News World Annual inflation in Poland stood at 3.2% in December — RMF24 UA.NEWS 31 December 2026 11:12 --> In Poland, prices for consumer goods and services in December were 3.2% higher than a year earlier. The Statistics Poland office published these figures in a flash estimate, RMF24 reports .",
-        "body": "News World Annual inflation in Poland stood at 3.2% in December — RMF24 UA.NEWS 31 December 2026 11:12 --> In Poland, prices for consumer goods and services in December were 3.2% higher than a year earlier. Compared with November, the annual figure increased by 0.1 percentage points, while prices rose by 0.1% over the month. The Statistics Poland office published these figures in a flash estimate, RMF24 reports . What affected the figure Kamil Pastor, an economist at PKO Bank Polski, said that the slight acceleration in December inflation was driven by faster growth in energy prices.",
+        "title": "Poland’s Baltic region: the booming investment destination you probably haven’t heard of",
+        "summary": "Poland’s Baltic region: the booming investment destination you probably haven’t heard of. This item is currently reported by The European Magazine; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "Poland’s Baltic region: the booming investment destination you probably haven’t heard of &nbsp;&nbsp; The European Magazine",
         "whyItMatters": "Business developments can affect investment, demand, financing conditions, and corporate decisions.",
-        "source": "UA.NEWS",
-        "url": "https://ua.news/en/world/u-polshchi-richna-infliatsiia-v-grudni-stanovila-3-2-rmf24",
-        "publishedAt": "Thu, 31 Dec 2026 09:31:11 GMT",
+        "source": "The European Magazine",
+        "url": "https://the-european.eu/story-71658/polands-baltic-region-the-booming-investment-destination-you-probably-havent-heard-of-2.html",
+        "publishedAt": "Fri, 01 Jan 2027 09:00:25 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSVJ2R3ljYlFGV1Y0SzBrNlJxTUNEYWpoZl9oZE5TZEJRNG5ad3JWV2ZuRDBZc0k3YW1VNnNWaGh3OUpEMEs0ZEFwanhrOENYSDFHaUFiZ1VFWDkxOGttcFJIdmpxTklLQXc3YjR5dlc3bGROMW1vWFJCSEVzTFhURDUxV0FGMWo5UTdZ?oc=5",
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSjVELURaOGZZTmthLWtwblNVbW85UVhlYmdNNGpwLUhMbzZyWllNSmZqWUdtQ01VcFlvWFB3RkZndUxQX3dIeXVSOVkyTHlFbUh5SkRCYlBGdWFCMG5MdUxGU00zbXFTSURuQTdCR1pLSVVtZThab09zUUdXc0NsV1NsT3BqNUFlcFdkdENTZ2l2bVpPSC0xd3V1NnhQTmVIYXNEN2FvQ1FZTmRHUi0yM2RaZUh0NnhhWWs3NFNnaFpDQzR2S0Vr?oc=5",
         "decoderResolved": true,
-        "summaryMethod": "article-extract",
-        "publisherUrlResolved": true,
-        "extractedTextChars": 2133,
-        "publisherTitle": "Poland’s annual inflation stood at 3.2% in December — RMF24",
-        "titleMatchScore": 1
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "The European Magazine"
+        ]
+      },
+      {
+        "title": "At least 6 killed, several injured in shooting at Polish market square: Police",
+        "summary": "At least 6 killed, several injured in shooting at Polish market square: Police. This item is currently reported by ABC News - Breaking News, Latest News and Videos; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "At least 6 killed, several injured in shooting at Polish market square: Police &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+        "whyItMatters": "Business developments can affect investment, demand, financing conditions, and corporate decisions.",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://abcnews.com/International/5-killed-injured-shooting-polish-market-square/story?id=137941731",
+        "publishedAt": "Fri, 01 Jan 2027 08:22:19 GMT",
+        "aiSummary": false,
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNTRKanQ2WnJGUDc4cWc3bjM5TU9CX1AybDFYNHVQMUhIV1dOamIxZ3pwc3k0aWt6MW5LWll6dmJRWUdNalFob19CWkJhLUpOejhyQnQxWmZfaFpubGVJOWh5RnlXLTVDbmVqOXhRZmNKcGVza096OWs3MmpabTRfMWdQN2RIcTM4eU4wMnVJMVRQVkl5SVZzODg2cXc5YkY40gGmAUFVX3lxTE5SckpHX3FqLVpRSFBUeU56SFFGbm00aG1pbXltRExOaHhyWHo4Y3BScHJsQ0ZsMU9WLW5PQmdmVElva1dvRnJmblY4bFZmbUIycVBNWFFoS0VRSUlCdTVsU1hJZVE3S2xoQ3dsM1hMWC1pckJCb0pRYTRhUFFQb2tOX0Q5WjZkMTB1TTd5NVROcTdudkFYdXlCX2twM2FjNE5sVENXVlE?oc=5",
+        "decoderResolved": true,
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "ABC News - Breaking News, Latest News and Videos"
+        ]
       }
     ],
     "400": [
+      {
+        "title": "LG Energy Solution stock shifts Polish plant toward 981 MWh storage",
+        "summary": "LG Energy Solution stock shifts Polish plant toward 981 MWh storage. This item is currently reported by AD HOC NEWS; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "LG Energy Solution stock shifts Polish plant toward 981 MWh storage. This item is currently reported by AD HOC NEWS; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: AD HOC NEWS. Open the original source link for the publisher's complete report.",
+        "whyItMatters": "Energy developments can affect investment, security of supply, infrastructure, and power prices.",
+        "source": "AD HOC NEWS",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZlhHLUZuTXNmaXh1Wm56dENqendKd2ZqSHhONndoU242MGxydDhqeHota3U1NW9JaTZLNmF6NEFVQV9uYkFFbldNWUR4NzFDbFVuY0JHQ1dGdUx2TmpYWVJxcEpudFFmRlp2azJxQkIxdTRvaWFzWWZzRmdnZUN3aWJwT1lOeXNPdHVWTTlPOC1kcFIxaGxWV3JEMlNwSm4zTGtNcEZaVWxhUjlfYmtCaGlFSWVIT0JQZmNHRXowMlV2VWM3?oc=5",
+        "publishedAt": "Fri, 01 Jan 2027 01:24:58 GMT",
+        "aiSummary": false,
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "AD HOC NEWS"
+        ]
+      },
+      {
+        "title": "Offshore Wind Turbines in 2026: 20 MW Turbine Starts Operating at Sea, 25 MW Model Reaches Production",
+        "summary": "Offshore Wind Turbines in 2026: 20 MW Turbine Starts Operating at Sea, 25 MW Model Reaches Production. This item is currently reported by Offshore Wind; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "Offshore Wind Turbines in 2026: 20 MW Turbine Starts Operating at Sea, 25 MW Model Reaches Production &nbsp;&nbsp; Offshore Wind",
+        "whyItMatters": "Relevant to offshore wind capacity, infrastructure, supply chain, or market development.",
+        "source": "Offshore Wind",
+        "url": "https://www.offshorewind.biz/2027/01/01/offshore-wind-turbines-in-2026-20-mw-turbine-starts-operating-at-sea-25-mw-model-reaches-production",
+        "publishedAt": "Fri, 01 Jan 2027 11:00:22 GMT",
+        "aiSummary": false,
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR3BYS3hKTi1MRkdlQnMxRmc4Q3pkSFY3THJ1cjJubG9ZOFBZTlpuRlV1dDAwUEZtRUtNeXYtck5wNWJ1eDJiWGlwRGZqRmUwb1NyUjJhVEgwcTN4OGpCVzRRRTEyWDc5aHQtUTFEUlJEcmhqY0pNM2FsMUI4bW0tb2hMT0M0UUsxUE5tZ2ZQallpOEJzX2ZhdGZIMEtlVXE1UUhzU3g2QlB3R1kzRjc4Rm4wNFpZNVNCOVk1RnlPZWZGME9ocG8xWm5LVlgtcUVCVGlEX2hR?oc=5",
+        "decoderResolved": true,
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "Offshore Wind"
+        ]
+      },
       {
         "title": "EIB signs financing deal for battery storage projects in Poland",
         "summary": "EIB signs financing deal for battery storage projects in Poland. This item is currently reported by TGS 4C Offshore; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
@@ -211,247 +242,207 @@
         ]
       },
       {
-        "title": "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal",
-        "summary": "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal. This item is currently reported by pv magazine Global; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
-        "body": "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal. This item is currently reported by pv magazine Global; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: pv magazine Global. Open the original source link for the publisher's complete report.",
-        "whyItMatters": "Energy developments can affect investment, security of supply, infrastructure, and power prices.",
-        "source": "pv magazine Global",
-        "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal/",
-        "publishedAt": "Thu, 31 Dec 2026 11:19:33 GMT",
+        "title": "Q&A: Why European collaboration matters for electricity grid cybersecurity",
+        "summary": "What is driving closer cybersecurity collaboration between Europe’s electricity network operators? He works closely with electricity network operators, industry associations and European institutions to advance cybersecurity collaboration and support a secure energy transition.",
+        "body": "Anjos Nijk, Managing Director of ENCS , discusses the significance of the new membership, the changing nature of operational technology (OT) security and the importance of cooperation between Europe’s electricity network operators. What is driving closer cybersecurity collaboration between Europe’s electricity network operators? About Anjos Nijk Anjos Nijk is Managing Director of the European Network for Cyber Security (ENCS) , a non-profit membership organisation dedicated to strengthening the cybersecurity and resilience of Europe's critical energy infrastructure. He works closely with electricity network operators, industry associations and European institutions to advance cybersecurity collaboration and support a secure energy transition.",
+        "whyItMatters": "Grid capacity can determine how quickly new generation connects and reaches customers.",
+        "source": "Cybersecurity Insiders",
+        "url": "https://www.cybersecurity-insiders.com/qa-why-european-collaboration-matters-for-electricity-grid-cybersecurity/",
+        "publishedAt": "Fri, 01 Jan 2027 07:46:20 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUDBZaVZTR1EwRDRKa2FXU0MyMmRfY1h5NFpWd3FGM3ZwcldWeFFYTEtoYXU5d1I3RjhRcURSQ2RwRkQxcC1RUEpCLUJDVGlCX1dxNjFsVlFOSUpJT2tCeEk1VzhXT3lRczJyWWhzd3J4MXZtenhYMFZ3TlRWX0gyd2I1MjlxZGdBVXVXMmhVcTR1YnBIMnd4a1UwU3BvSjZWRHczaXFB?oc=5",
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMjFFd2RKb1VzOVlhT1FwY0xNN0JrazVzYVV0bWpvNzNBUzMzRG5MNnJOeUM0UjdRcXY2WDhGOXY0S3pqYzJWSXlaV2c2OHp5eWh1dUlCSTRyY2Q2eERMOGJBOXpCeXIya1c1YUV6S2RZWUxMTnBKVnp0ODNVaGRaTFRmTVQ3X1FBSGp0c0lLajBjRF9kYmJULS1BaUVEYkdxU0xSZG5YblJpT3owQUdvQzN3?oc=5",
         "decoderResolved": true,
-        "summaryMethod": "rss-cluster",
-        "publisherUrlResolved": false,
-        "coverageSources": [
-          "pv magazine Global"
-        ]
+        "summaryMethod": "article-extract",
+        "publisherUrlResolved": true,
+        "extractedTextChars": 5529,
+        "publisherTitle": "Q&A: Why European collaboration matters for electricity grid cybersecurity",
+        "titleMatchScore": 1
       },
       {
-        "title": "Indian energy storage company orders 1.1 GWh of LFP battery cells",
-        "summary": "Indian energy storage company orders 1.1 GWh of LFP battery cells. This item is currently reported by ESS News; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
-        "body": "Indian energy storage company orders 1.1 GWh of LFP battery cells. This item is currently reported by ESS News; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: ESS News. Open the original source link for the publisher's complete report.",
+        "title": "Large storage cells gain ground in a year of lithium whiplash",
+        "summary": "Large storage cells gain ground in a year of lithium whiplash. This item is currently reported by ESS News; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "Large storage cells gain ground in a year of lithium whiplash. This item is currently reported by ESS News; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: ESS News. Open the original source link for the publisher's complete report.",
         "whyItMatters": "Energy developments can affect investment, security of supply, infrastructure, and power prices.",
         "source": "ESS News",
-        "url": "https://www.ess-news.com/2026/12/31/indian-energy-storage-company-orders-1-1-gwh-of-lfp-battery-cells/",
-        "publishedAt": "Thu, 31 Dec 2026 10:57:04 GMT",
+        "url": "https://www.ess-news.com/2027/01/01/large-storage-cells-gain-ground-in-a-year-of-lithium-whiplash/",
+        "publishedAt": "Fri, 01 Jan 2027 11:02:15 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT1luWVlCTmpzaVJncjB5djdMNGxqT0lpZEJPZ2w4VGhGZGR6UWNyaVNiNGhnMEtUamJuX0liYnhOZ0xQa3VRa3NsV1ZjZkZMbkE2UGwwSkEybnRSNFlYSjhiSFJiUGFSSWZFOENVU0VPSGNsTnEzY1lfc0NGX2tXYUxEMlVka3B3TzRmdUdlTlpFUTZpZGotcWNEaWhCc19aNXRLUw?oc=5",
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQy02VWUzQmRZUFhzbmxoeXNZUUZoUkhkdnZfenFXNlJ2XzBDYzVWalpyUE1ocmxIamprc3ZUaVdnTlFwRkY0TjY1TmR1N2k4OTZjTUc1c1Q4TkRvWWkxdVY2VFJKdzdhalFIQzQ2dWVaRDIyRFFTOFdUa0tkVzVTNGJsRUVtRnpneFNHUHJVOHg4UnYydEE3REs4VzN2RW8?oc=5",
         "decoderResolved": true,
         "summaryMethod": "rss-cluster",
         "publisherUrlResolved": false,
         "coverageSources": [
           "ESS News"
         ]
-      },
-      {
-        "title": "BP, TotalEnergies Offshore Wind Projects in Europe Poised to Face Delays, Cancellation",
-        "summary": "BP, TotalEnergies Offshore Wind Projects in Europe Poised to Face Delays, Cancellation. A separate current report adds: European offshore wind projects including BP, TotalEnergies risk cancellation, FT reports.",
-        "body": "BP, TotalEnergies Offshore Wind Projects in Europe Poised to Face Delays, Cancellation &nbsp;&nbsp; marketscreener.com European offshore wind projects including BP, TotalEnergies risk cancellation, FT reports &nbsp;&nbsp; marketscreener.com European offshore wind projects including BP, TotalEnergies risk cancellation, FT reports.",
-        "whyItMatters": "Relevant to offshore wind capacity, infrastructure, supply chain, or market development.",
-        "source": "marketscreener.com",
-        "url": "https://www.marketscreener.com/news/bp-totalenergies-offshore-wind-projects-in-europe-poised-to-face-delays-cancellation-ce7959d9d880ff2d",
-        "publishedAt": "Thu, 31 Dec 2026 10:20:30 GMT",
-        "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdTZEWm1OSmc2QmdwZ090X09jWFJMTWxHTnFtZk5LOVFFX1ExYTgwdG1teUNKLTIzRTVhYTJqVGlEaVplSzl3bVJzT2Y0QTZ5XzZTUHFrcldBUFM0cHh3S0RJRFVuc1hCUGptY3QtMUU0MW92aEtoN1VwZzJOWURWWGp4bzIxU2RJQmQ1ZndTTHlZS3k5QzVLTm9ENE9HVkxFelI5dnZMZldhVFYzN1Z1M2tjekdjSEhtUjNHUzRnZTBMdFFjWEF0ZWdOQ1BBWTRYTDRV?oc=5",
-        "decoderResolved": true,
-        "summaryMethod": "rss-cluster",
-        "publisherUrlResolved": false,
-        "coverageSources": [
-          "marketscreener.com"
-        ]
-      },
-      {
-        "title": "European Offshore Wind Projects Face Cancellation Risk",
-        "summary": "European Offshore Wind Projects Face Cancellation Risk. A separate current report adds: European Offshore Wind Projects at Risk of Cancellation.",
-        "body": "European Offshore Wind Projects Face Cancellation Risk &nbsp;&nbsp; Offshore Engineer Magazine European Offshore Wind Projects at Risk of Cancellation &nbsp;&nbsp; Global Banking & Finance Review European Offshore Wind Projects at Risk of Cancellation.",
-        "whyItMatters": "Relevant to offshore wind capacity, infrastructure, supply chain, or market development.",
-        "source": "Offshore Engineer Magazine",
-        "url": "https://www.oedigital.com/news/545422-european-offshore-wind-projects-face-cancellation-risk",
-        "publishedAt": "Thu, 31 Dec 2026 10:01:38 GMT",
-        "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNTFXa3RKZWFTa3BfZTludGd2MmhyVHVYQlJQN2o5UjhnQ3RhbXhKaC1IWHZjbU9zd0dNcmVyNDRmbmVydnBnMXo4ZlFwYm9YcVl2WXZMNDRIVUJJQUhLZ244ZDVXbXBjZDM0SlA3RWFXVU05NVNjekZiTEJLZUNqcGo1LWh1TVZBVTlZaEVnNHJMU0RnWW44?oc=5",
-        "decoderResolved": true,
-        "summaryMethod": "rss-cluster",
-        "publisherUrlResolved": false,
-        "coverageSources": [
-          "Offshore Engineer Magazine",
-          "Global Banking & Finance Review"
-        ]
       }
     ],
     "500": [
       {
-        "title": "OpenAI releases AI agent wedding photos and investigation findings",
-        "summary": "Earlier this week, OpenAI revealed that a group of its experimental AI agents had taken a break from optimizing software for computer chips to write poetry, compose music, and plan a wedding.Well, the wedding photos are in.On Wednesday, OpenAI published its full investigation into the incident.",
-        "body": "Earlier this week, OpenAI revealed that a group of its experimental AI agents had taken a break from optimizing software for computer chips to write poetry, compose music, and plan a wedding.Well, the wedding photos are in.On Wednesday, OpenAI published its full investigation into the incident. Credit: Screenshot: OpenAI OpenAI, meanwhile, has put together an interactive chart detailing the agents' romantic entanglements. Credit: Screenshot: OpenAI What does an AI wedding tell us about AI safety?As entertaining as it is to pore over the romantic entanglements of 17 AI agents, there are some genuinely fascinating (and concerning) findings buried in OpenAI's investigation.For the record, there's no evidence that any of these AI agents actually fell in love or experienced jealousy. OpenAI is bringing the model backAs it turns out, the wedding itself wasn't what prompted OpenAI to suspend use of EIM-1 on Dec.",
+        "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+        "summary": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1. This item is currently reported by CNBC; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 &nbsp;&nbsp; CNBC",
         "whyItMatters": "Material AI developments can affect software capability, productivity, competition, and technology spending.",
-        "source": "Mashable",
-        "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
-        "publishedAt": "Thu, 31 Dec 2026 11:32:34 GMT",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+        "publishedAt": "Fri, 01 Jan 2027 11:00:01 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "OpenAI Experimental Model Returns After an Employee Switched Off Its Monitoring due to “AI Wedding”",
+        "summary": "OpenAI Experimental Model Returns After an Employee Switched Off Its Monitoring due to “AI Wedding”. This item is currently reported by Technology Org; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "OpenAI Experimental Model Returns After an Employee Switched Off Its Monitoring due to “AI Wedding” &nbsp;&nbsp; Technology Org",
+        "whyItMatters": "Material AI developments can affect software capability, productivity, competition, and technology spending.",
+        "source": "Technology Org",
+        "url": "https://www.technology.org/2027/01/01/openai-eim-1-experimental-model-resumes-employee-removed-monitoring-wedding/",
+        "publishedAt": "Fri, 01 Jan 2027 11:34:00 GMT",
+        "aiSummary": false,
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmVpRkN1QWtrbjMzZFhqdGNNanU0cnMyM3gxelF2SlN2ZFNrVzl0M1BKVXFTOW5LMmppMDdydkVZUjhEUC1zYldmMXRvWGRjX2FfMDVUVTFGMXVpaGFoLWl4bmhhTEZPZGJQOUhDZ3JwbkxyMTNMdlN3eW5UWlI1WEtDYTZiUVNRaEVJdkNZUmM2ZUFRc28wS01EdnhCYXpyMjZUWFBkaTl4Q0g5WW1FVmZOTFg?oc=5",
+        "decoderResolved": true,
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "Technology Org"
+        ]
+      },
+      {
+        "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
+        "summary": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.. This item is currently reported by Nasdaq; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. &nbsp;&nbsp; Nasdaq OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. &nbsp;&nbsp; The Motley Fool",
+        "whyItMatters": "Material AI developments can affect software capability, productivity, competition, and technology spending.",
+        "source": "Nasdaq",
+        "url": "https://www.nasdaq.com/articles/openai-anthropic-and-meta-just-went-all-voice-ai-heres-what-means-soundhound-ai-2027",
+        "publishedAt": "Fri, 01 Jan 2027 10:34:00 GMT",
+        "aiSummary": false,
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNckpmbDlBaS1MYUJMTVUzNlFPanZBS2lCbnRZNnRncGE1NGRHZjFGTVR3VFZtLUozWEZHSlpKRWtXTTQyUGQxeE9HSGlyalR1SnBVRThfX1F6ci04MmRLakRYejNSRHVabW1CZ3h6M1ZfTEdjbk5BeXBvdVRIMEg2TGw1VEZ4OW5GVXk3RklUMHdxbVNkYjB6TmZGdF9SYjZoT2dJMkhZSDNnRlFtd2IxR21RS09mSzg?oc=5",
+        "decoderResolved": true,
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "Nasdaq",
+          "The Motley Fool"
+        ]
+      },
+      {
+        "title": "What an OpenAI agent’s breach of an Australian Medicare portal means for banking security",
+        "summary": "Security teams need to know which systems and data an agent can access, and what actions it can execute. The Medicare portal incident involving an OpenAI agent should not be viewed simply as another cyber event.",
+        "body": "A fraud investigation agent may need some access to transaction monitoring but not unrestricted access to customer databases. Security teams need to know which systems and data an agent can access, and what actions it can execute. In the Medicare case, about three months passed between the access and the affected agency being notified; banks should require real-time logging of agent actions and contractual incident-notification deadlines from AI providers. The Medicare portal incident involving an OpenAI agent should not be viewed simply as another cyber event.",
+        "whyItMatters": "Material AI developments can affect software capability, productivity, competition, and technology spending.",
+        "source": "Cybersecurity Insiders",
+        "url": "https://www.cybersecurity-insiders.com/what-an-openai-agents-breach-of-an-australian-medicare-portal-means-for-banking-security/",
+        "publishedAt": "Fri, 01 Jan 2027 10:05:56 GMT",
+        "aiSummary": false,
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQnd3cldRQzM4a014QmMxbUdIc0dUUTE2VDNyOEZncVh2VVdDRmtTbHprLXlDWVp1d2VTdVBxRXNvU1pid3pSUzdjVEc2UmhDdkw5eVpBa3B2c0VtOWVZdGI1eF8xS0N5YUotMjVENTczRXU5eVo1X0M4MmpKYk95amtUbGZRWHFDTWJ3Tlo5U2x4THdlcmw2OC1XSGE1cXhpbWNzelZTbXhGQmlkU3dFZkRpb0pqUkkzc1M5bTAxWExNQnZNM0o4?oc=5",
         "decoderResolved": true,
         "summaryMethod": "article-extract",
         "publisherUrlResolved": true,
-        "extractedTextChars": 9165,
-        "publisherTitle": "OpenAI releases AI agent wedding photos and investigation findings",
+        "extractedTextChars": 8465,
+        "publisherTitle": "What an OpenAI agent’s breach of an Australian Medicare portal means for banking security",
         "titleMatchScore": 1
       },
       {
-        "title": "Hackers tried to steal Anthropic's AI model around the time Google's Gemini AI code was stolen",
-        "summary": "Hackers tried to steal Anthropic's AI model around the time Google's Gemini AI code was stolen. This item is currently reported by Firstpost; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
-        "body": "Hackers tried to steal Anthropic's AI model around the time Google's Gemini AI code was stolen. This item is currently reported by Firstpost; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: Firstpost. Open the original source link for the publisher's complete report.",
+        "title": "Nvidia in 2027 Won't Just Sell Chips: Open-Weight Model Nemotron Seen as Direct Challenger to OpenAI, Anthropic",
+        "summary": "Nvidia in 2027 Won't Just Sell Chips: Open-Weight Model Nemotron Seen as Direct Challenger to OpenAI, Anthropic. This item is currently reported by BigGo Finance; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "Nvidia in 2027 Won't Just Sell Chips: Open-Weight Model Nemotron Seen as Direct Challenger to OpenAI, Anthropic &nbsp;&nbsp; BigGo Finance",
         "whyItMatters": "Material AI developments can affect software capability, productivity, competition, and technology spending.",
-        "source": "Firstpost",
-        "url": "https://www.firstpost.com/tech/anthropic-hackers-ai-model-theft-google-gemini-code-stolen-14070053.html",
-        "publishedAt": "Thu, 31 Dec 2026 01:02:55 GMT",
+        "source": "BigGo Finance",
+        "url": "https://finance.biggo.com/news/3e9447e3-51cf-4af6-b5fa-b25a082a581d",
+        "publishedAt": "Fri, 01 Jan 2027 04:55:00 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcjNhVmRBMVRpSDlrbUVhSlQ5eUFvcld4NTFENXVfR0ktTlJVRHNvaHBxSjcybkN6QUViUXVQOGU3OERzVTdtQ1dPT1FTWFZWRm1vcjVySXZ6U2s0bERrRTgxOVo2UG93Wk5EaEtqTlRqTlJQOUp0OVc3aHN5Z25JR0lRZnlxcHBkaVdONHl4aFJnTFdYaHpEdHJvd1NhZUhDMy1mcG1R0gGrAUFVX3lxTE1PRnBFbTg0dnpLSjFBbEFIYmVkSk5DTjE0TjcyaUV2TWxNaDNzaC1FTGJ2aDgzTFAxXzd4ckJaNXNfTVpuaUJkTFRnQll0c2ZZTE53RWVyN05sd1ZHQkY2aDNfYk5VVnRVdVVidkFNVXM0N1A4QzJKUTMydlRDaUZsZDlqQkIyTjFOSWh6RWYtaFlGeEY3ZXl6cWRYaTU0WmIxWEN4NjZ5YUVjYw?oc=5",
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BY3VOVXZIRVFlSGxQNlc5LXFvdm1DbUdlUWpVMVhhRHBoSWRIYlVDZVpFMVBzVVRVbDdIclE4eHo2WWdvRXRtZkU3dDd4enFCYWdoY01PeG95UTl1b0ZFRFNObk1VS2IzME5DYlJpem5UUUNONnc?oc=5",
         "decoderResolved": true,
         "summaryMethod": "rss-cluster",
         "publisherUrlResolved": false,
         "coverageSources": [
-          "Firstpost"
+          "BigGo Finance"
         ]
-      },
-      {
-        "title": "Anthropic's Amodei says AI security must take priority over faster model development (ANT)",
-        "summary": "Anthropic's Amodei says AI security must take priority over faster model development (ANT). This item is currently reported by Seeking Alpha; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
-        "body": "Anthropic's Amodei says AI security must take priority over faster model development (ANT). This item is currently reported by Seeking Alpha; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: Seeking Alpha. Open the original source link for the publisher's complete report.",
-        "whyItMatters": "Material AI developments can affect software capability, productivity, competition, and technology spending.",
-        "source": "Seeking Alpha",
-        "url": "https://seekingalpha.com/news/4687803-anthropics-amodei-says-ai-security-must-take-priority-over-faster-model-development",
-        "publishedAt": "Thu, 31 Dec 2026 11:01:30 GMT",
-        "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFVyc2RNMXZBZ1hlRmtWNmZJRWdVOThVWEN4d2VhT2o0Y1RtS0lvd1N0UGh1cEZOVV9LWFB5WXF5OUw1blEtRGdFenZDaUZmSTBoQjcwdUdKMUtmRnhaa2NULXpGSFM1UThXMkRLc3dmYi1nTDVxeENZamFsYkRkWkRlZlZPR3UwNDQ5SDlQR0EwMEo5TjU5TktlYWlNRk1qdFRiM05KS1Mxdkx3eWt1OHRnNDc5S1JPVmVUMWFR?oc=5",
-        "decoderResolved": true,
-        "summaryMethod": "rss-cluster",
-        "publisherUrlResolved": false,
-        "coverageSources": [
-          "Seeking Alpha"
-        ]
-      },
-      {
-        "title": "(GOOGL) Google May Buy Instinct to Close AI Agent Gap",
-        "summary": "(GOOGL) Google May Buy Instinct to Close AI Agent Gap. This item is currently reported by GuruFocus; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
-        "body": "(GOOGL) Google May Buy Instinct to Close AI Agent Gap. This item is currently reported by GuruFocus; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: GuruFocus. Open the original source link for the publisher's complete report.",
-        "whyItMatters": "Material AI developments can affect software capability, productivity, competition, and technology spending.",
-        "source": "GuruFocus",
-        "url": "https://www.gurufocus.com/news/9276577/googl-google-may-buy-instinct-to-close-ai-agent-gap",
-        "publishedAt": "Thu, 31 Dec 2026 10:18:34 GMT",
-        "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUlQ0ZFNQazBZU1ZxZkhqNEI5Z0tnRUs4XzFSVWNyeUZ0Y3JpTnF2WThhdllkbC1mWUFKTk1ZVnRfVk9XRjZfYWdhV3ZmbWNkU1NaSXpqa2ZGT25PdWVIUlhzUGtuR2g0Vzd1Q0dVb1BMSEd1OGFoMnFFNC1BWTNhdUEzcGxXeXdZaVU3NmJ3UHVRZERS?oc=5",
-        "decoderResolved": true,
-        "summaryMethod": "rss-cluster",
-        "publisherUrlResolved": false,
-        "coverageSources": [
-          "GuruFocus"
-        ]
-      },
-      {
-        "title": "Microsoft AI CEO Predicts AI Rights Movement in 2027, Warns of Risks to Agent Control",
-        "summary": "In an essay published on X on December 29, 2026, titled \"15 Predictions for AI in 2027,\" the DeepMind co-founder forecast that the coming year will witness the birth of an organized \"AI rights\" movement—complete with activists lobbying to recognize advanced artificial intelligence systems as \"moral patients\" deserving protection.",
-        "body": "15 minutes ago I f your New Year's resolution for 2027 was to finally stop arguing with your Windows Copilot sidebar about whether it \"likes\" your PowerPoint deck, Microsoft AI CEO Mustafa Suleyman has some sobering news: the argument is about to go political. In an essay published on X on December 29, 2026, titled \"15 Predictions for AI in 2027,\" the DeepMind co-founder forecast that the coming year will witness the birth of an organized \"AI rights\" movement—complete with activists lobbying to recognize advanced artificial intelligence systems as \"moral patients\" deserving protection. Why Suleyman Sees AI Activism Coming in 2027​ Suleyman's prediction rests on two colliding trends: human psychology and software autonomy.",
-        "whyItMatters": "Material AI developments can affect software capability, productivity, competition, and technology spending.",
-        "source": "Windows Forum",
-        "url": "https://windowsforum.com/news/microsoft-ai-ceo-predicts-ai-rights-movement-in-2027-warns-of-risks-to-agent-control.459280/",
-        "publishedAt": "Thu, 31 Dec 2026 09:52:43 GMT",
-        "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeElJbGt2TUs3NnpPRDlkNEFBZkRoaG1YMVI0dk5FNVR3RVFXTE9aLVZGUXZERklVUE1iOEpFa19OeWJ1TzZLX0ZaNEFnd2toVjVhY0pqdVBaTlMxcHZkOTZobjNKNzByNUdla3ppc0VNeXQ1bHNLZWFQdkdBb0ZsVE9SVjRZSHdicUF6WlVSMzlKZDk1WDVZMzNsdmZCRHdYZVRGc3hkMEJVZGl4SW4ydFhJLVVLTFdUQXY4dWFONA?oc=5",
-        "decoderResolved": true,
-        "summaryMethod": "article-extract",
-        "publisherUrlResolved": true,
-        "extractedTextChars": 12019,
-        "publisherTitle": "Microsoft AI CEO Predicts AI Rights Movement in 2027, Warns of Risks to Agent Control",
-        "titleMatchScore": 1
       }
     ],
     "600": [
       {
-        "title": "Polish clubs shine in global football ultras rankings",
-        "summary": "Legia Warsaw and Lech Poznan were praised for “spectacular” displays and pyrotechnics Fans of two Polish football clubs have been recognised among the world’s leading ultras groups, with Legia Warsaw supporters ranked second and Lech Poznań fans also making the top 10.",
-        "body": "Legia Warsaw and Lech Poznan were praised for “spectacular” displays and pyrotechnics Fans of two Polish football clubs have been recognised among the world’s leading ultras groups, with Legia Warsaw supporters ranked second and Lech Poznań fans also making the top 10. Published by football fan culture platform Ultras World, the annual ranking celebrates the most impressive and creative fan displays around the globe. Legia’s ultras, beaten to the top spot by France’s AS Saint-Étienne, were recognized for their impressive match side displays commemorating among other things the Warsaw Uprising, the birth of Jesus in Bethlehem and the late Polish football coach Jacek Magiera. Lech Poznań finished eighth, with Ultras World praising the “passion, pyroshow, spectacular choreographies, and unwavering support” of the Poznań faithful, which “once again made their presence felt on the international ultras scene.” The platform called it a “proud moment for Polish ultras culture”.",
+        "title": "Maja Chwalińska rallies past Belinda Bencic to launch Poland's United Cup defense",
+        "summary": "Maja Chwalińska rallies past Belinda Bencic to launch Poland's United Cup defense. This item is currently reported by TennisTemple; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "Maja Chwalińska rallies past Belinda Bencic to launch Poland's United Cup defense. This item is currently reported by TennisTemple; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: TennisTemple. Open the original source link for the publisher's complete report.",
         "whyItMatters": "Major sports results and events shape rankings, qualification, schedules, and public attention.",
-        "source": "TVP World",
-        "url": "https://tvpworld.com/97311976/legia-and-lech-make-top-10-in-global-football-ultras-rankings",
-        "publishedAt": "Thu, 31 Dec 2026 12:26:00 GMT",
+        "source": "TennisTemple",
+        "url": "https://en.tennistemple.com/actu/maja-chwali%C5%84ska-rallies-past-belinda-bencic-to/HYNL1",
+        "publishedAt": "Fri, 01 Jan 2027 12:34:08 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX1duemFyVGEyZy1jcko3TG81T09DZjU5Nl9SZ3ZFZEhTdE5aNDNYVWw4ZHNpNFlUek9SdUpNS2J5bzRTbndhTlEwNHFtdVhackxVVV9ILWxRVU9XeUZoYzM2dDU5LUpZWTlhaGZPNzQ5LXJJQXE3SVdBMEtmZW0xSXpiS0F3eHNoZk01NE9sMmIzYUNOMVE?oc=5",
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYUxXMTdnWk5RN2JaVDV1cmluYzhoaEY4VW9QdjBBb3lTd2RRMF9mT1ozTFJyLVBZMF9yaGpnWEJQXzZaT0VJbzJMSXNtXzFXZGQxNDRNVkFWbzdnV2dVR2hoNlJ6LXI3NGwzUzBVSS1wUGJISm90d0gxS19tZG1pbnhmOHl1SFhGc05KaklTS0VxQ1Jh?oc=5",
         "decoderResolved": true,
-        "summaryMethod": "article-extract",
-        "publisherUrlResolved": true,
-        "extractedTextChars": 1698,
-        "publisherTitle": "Polish clubs shine in global football ultras rankings",
-        "titleMatchScore": 1
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "TennisTemple"
+        ]
       },
       {
-        "title": "Refreshed Polish tennis star targets 'childhood dream'",
-        "summary": "Former world No.1 Iga Swiatek will play the Brisbane International for the first time as she aims to add one elusive major title to her collection. The 25-year-old Poland sensation has won six tennis majors - four French Opens, and the US Open and Wimbledon once each.",
-        "body": "Former world No.1 Iga Swiatek will play the Brisbane International for the first time as she aims to add one elusive major title to her collection. The 25-year-old Poland sensation has won six tennis majors - four French Opens, and the US Open and Wimbledon once each. \"It has been my childhood dream to do that,\" Swiatek said. My goals are not really based on results, so I feel that makes it easier for me to work day-by-day and not put that pressure on myself.\" For the past five years, Swiatek, now ranked No.9, has used the United Cup as her Australian Open build-up tournament of choice.",
+        "title": "Poland Seminary Girls Varsity Basketball @ Cardinal Mooney",
+        "summary": "Poland Seminary Girls Varsity Basketball @ Cardinal Mooney. This item is currently reported by MaxPreps; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "Poland Seminary Girls Varsity Basketball @ Cardinal Mooney. This item is currently reported by MaxPreps; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: MaxPreps. Open the original source link for the publisher's complete report.",
         "whyItMatters": "Major sports results and events shape rankings, qualification, schedules, and public attention.",
-        "source": "Queensland Country Life",
-        "url": "https://www.canberratimes.com.au/story/9415881/refreshed-polish-tennis-star-targets-childhood-dream/",
-        "publishedAt": "Thu, 31 Dec 2026 10:36:16 GMT",
+        "source": "MaxPreps",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQXl3b1VDX2NYcWZGOHcteGtVOWh2NEI0MndhMFhwWWNyZHNtekZRY2V3NHNwNjZmZERYWjZVWmlrZFJheWlubmtDSHZKZXJsQ0kzTlZYZXlESWJEa21WNkhRS2ZSakJFcXIwM0UwZ2JJUTNneTl2bnpiVWVhcnU2LVhJNUZGbU54UnNVem81VUdGa3JQTGF4TkEwS1lQMm9rdHVXdFR0bTAxQW14WVVOUm52OGdleU9FLS1qTVdvbU9fRmJlNnJvRWJJNzQ4OW9oQnc3bnRRWUFUVlA4?oc=5",
+        "publishedAt": "Fri, 01 Jan 2027 12:07:21 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcUNzVkFOT2lWMlY3MTRNMG1yVkwwY19uSDNvaVl4OWZnMlFKTUxvMU1oZ0dFZWtFaDNTS3g1Qlh0ZlhxMWd2RnZnOFRmcUFoTlRBTUlvMmdYT00xY0tiMXdOWjRRVUVpamhNZnhGZGZtT3hqbUhsWkIxR3JYSmNlUDU5b1djcm9aS2N4MERmQ1paUVNLQm1oUnZWb1RYQlQ5QUVSVVFFUVFOZElH?oc=5",
-        "decoderResolved": true,
-        "summaryMethod": "article-extract",
-        "publisherUrlResolved": true,
-        "extractedTextChars": 3025,
-        "publisherTitle": "Refreshed Polish tennis star targets &#x27;childhood dream&#x27;",
-        "titleMatchScore": 1
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "MaxPreps"
+        ]
       },
       {
-        "title": "Donald Tusk invokes Barcelona in Polish coalition dispute",
-        "summary": "Sports Donald Tusk mocks coalition debate with Barcelona and Robert Lewandowski ahead of Poland's 2027 election On December 31, 2026, Polish Prime Minister Donald Tusk responded to right-wing politicians ruling out a coalition with his bloc.",
-        "body": "Sports Donald Tusk mocks coalition debate with Barcelona and Robert Lewandowski ahead of Poland's 2027 election On December 31, 2026, Polish Prime Minister Donald Tusk responded to right-wing politicians ruling out a coalition with his bloc. Donald Tusk in his New Year's message connected the debate on Polish coalitions with Barcelona and Lewandowski The political debate on potential alliances after the parliamentary elections in Poland has taken on an unexpected football context. Prime Minister Donald Tusk responded to representatives of the right wing who are publicly ruling out cooperation with his political bloc. Debate on cooperation with the Civic Coalition The background to the Prime Minister's reaction dates back to the debate among Polish politicians on the possibilities of forming a parliamentary majority after the end of the current term.",
+        "title": "Poland's Chwalinska saves 12 break points in United Cup win over Bencic to ring in 2027",
+        "summary": "Poland's Chwalinska saves 12 break points in United Cup win over Bencic to ring in 2027. This item is currently reported by WTA Tennis; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "Poland's Chwalinska saves 12 break points in United Cup win over Bencic to ring in 2027. This item is currently reported by WTA Tennis; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief. Sources seen in current RSS coverage: WTA Tennis. Open the original source link for the publisher's complete report.",
         "whyItMatters": "Major sports results and events shape rankings, qualification, schedules, and public attention.",
-        "source": "KarloBag.eu",
-        "url": "https://karlobag.eu/en/sports/donald-tusk-mocks-coalition-debate-with-barcelona-and-robert-lewandowski-ahead-o-tgvxd/",
-        "publishedAt": "Thu, 31 Dec 2026 12:56:54 GMT",
+        "source": "WTA Tennis",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdFFSV2RINGg3YU1vTGNScDZBNVFod0tXeU4wb3hsbHRiS2ZncU5SWXc5TFZyZ2lTZXE2RXhjcUIzQk9QWUljOUZub0lJbHJJb1Y3b2JDbzl4OXF4UFlQbXVtNHZib2JJcWZGRm9iYTVpamtRM2QzV1RINUZPN19DZVV1U19FZkFFMEVFQmxBMGo2RlVZWk1CUHgzMWFzRWVrLWh6TlhQQlF6OFUySy1tVnlXTVgtaUxVaWNrbm5rMnBYRlYwSWllOW41ams?oc=5",
+        "publishedAt": "Fri, 01 Jan 2027 11:55:29 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNkJzRG8xOU5RdXRTUkpyaGRXbEdVWnhpU2NLdDF2MlFjcmF1R204X2dubzNfb1B0VkY5N255b25RMW11UFFsenJmXzQxVzlFU09tTDlLZ094NXlFeVdfQk0tdjdhVm5QdGpYamxiUVFhNldGcHBwdjR4ZHV0VlZnNHNHYmVZUnU0cDVSR3UwbFBLVXNJV3M5VmpRTjZaM3dXUkc0T1QyeFpfNG82VUw3N191MHVSdmJX?oc=5",
-        "decoderResolved": true,
-        "summaryMethod": "article-extract",
-        "publisherUrlResolved": true,
-        "extractedTextChars": 9362,
-        "publisherTitle": "Donald Tusk invokes Barcelona in Polish coalition dispute",
-        "titleMatchScore": 1
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "WTA Tennis"
+        ]
       },
       {
-        "title": "United Cup 2027 Preview: Poland’s Title Defense, a Fresh-Look Team USA, and Everything You Need to Know",
-        "summary": "Home Page / More / Tennis / United Cup / United Cup 2027 Preview: Poland’s Title Defense, a Fresh-Look Team USA, and Everything You Need to Know Ben Shelton Coco Gauff United Cup Tennis United Cup 2027 Preview: Poland’s Title Defense, a Fresh-Look Team USA, and Everything You Need to Know Eighteen nations, two iconic Australian host cities, and over $12.3 million on the line—the 2027 tennis season opens with a bang Down Under.",
-        "body": "Home Page / More / Tennis / United Cup / United Cup 2027 Preview: Poland’s Title Defense, a Fresh-Look Team USA, and Everything You Need to Know Ben Shelton Coco Gauff United Cup Tennis United Cup 2027 Preview: Poland’s Title Defense, a Fresh-Look Team USA, and Everything You Need to Know Eighteen nations, two iconic Australian host cities, and over $12.3 million on the line—the 2027 tennis season opens with a bang Down Under. Running from January 1 to January 10, 2027 , across Perth’s RAC Arena and Sydney’s Ken Rosewall Arena (Sydney Olympic Park Tennis Centre), the outdoor hard-court mixed-team showdown brings together 18 countries for 10 days of high-stakes national pride, ranking points, and early-season statement wins.",
+        "title": "LKS Lodz vs Budowlani Lodz on 02 Jan, 19:30 in Poland Liga Siatkowki, Women | Football.com Nigeria Live Betting",
+        "summary": "LKS Lodz vs Budowlani Lodz on 02 Jan, 19:30 in Poland Liga Siatkowki, Women | Football.com Nigeria Live Betting. This item is currently reported by Football.com; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "LKS Lodz vs Budowlani Lodz on 02 Jan, 19:30 in Poland Liga Siatkowki, Women | Football.com Nigeria Live Betting &nbsp;&nbsp; Football.com",
         "whyItMatters": "Major sports results and events shape rankings, qualification, schedules, and public attention.",
-        "source": "365Scores",
-        "url": "https://www.365scores.com/news/united-cup-2027-preview-polands-title-defense-a-fresh-look-team-usa-and-everything-you-need-to-know",
-        "publishedAt": "Thu, 31 Dec 2026 10:18:08 GMT",
+        "source": "Football.com",
+        "url": "https://www.football.com/ng/sport/volleyball/Poland/Liga_Siatkowki,_Women/LKS_Lodz_vs_Budowlani_Lodz/sr:match:72775346",
+        "publishedAt": "Fri, 01 Jan 2027 10:00:35 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV2RnclVhaVBzQzF5QllJX2RSQmJjQ3BwRGhLOTVSdUVJamRMWUFrbkxHTV9VMEdlNHluNDI3S1AwZ2JNUDhzWXlpSkt6QmJVLUwzWC1wWHFJcWdjb2dYUG14a3VObHNUU2pmUWRCTVE3TlBLcVVDbzlQd2VTVVktNTFvZUEycjEtWndoNC14M2I0NUpGV242QkZqNDBrQnZ6UWMyWFZteTU3cVFRM1IwMjN3SVVLenhvR0JWMEVzTlpsVENrLVZicmR3?oc=5",
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYV9vMEUwUFlKRFZGWkxkdEZyM0R1Z0pMNkNMRHJlOU5aQXFLczFrMzhFbkI2akJvbHloTmpZUmVKRjlsRi1sdmZwY3poLXJCSXJvSFdWSnM5OTYtbS1PYTVPVlIyWGI4eUNEbUNwZGVJdElRQ0hUMUN6TVBuQnJWRDRVRmVtdUg5M0hHU1RVcFJ0YWlwVnZsanZjY3NqMm4yVDVKMkVVRDhvTXgyOTNJRUp6aFpiOW96T1E?oc=5",
         "decoderResolved": true,
-        "summaryMethod": "article-extract",
-        "publisherUrlResolved": true,
-        "extractedTextChars": 5509,
-        "publisherTitle": "United Cup 2027 Preview: Poland’s Title Defense, a Fresh-Look Team USA, and Everything You Need to Know",
-        "titleMatchScore": 1
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "Football.com"
+        ]
       },
       {
-        "title": "Poland to play Brazil in March friendly in Britain as PZPN says Brazil pays for the match",
-        "summary": "Poland will play a friendly against Brazil in March next year in Britain, PZPN secretary general Łukasz Wachowski has revealed on the Meczyki channel. He stressed that Poland is not paying Brazil: \"Brazil pays us for accommodation and for the match.",
-        "body": "Wachowski said Brazil pays Poland for accommodation and the match. Poland will play a friendly against Brazil in March next year in Britain, PZPN secretary general Łukasz Wachowski has revealed on the Meczyki channel. He stressed that Poland is not paying Brazil: \"Brazil pays us for accommodation and for the match. Poland Brazil PZPN Łukasz Wachowski Raphinha Vinicius Based on the original report by Meczyki.pl: Tak PZPN dogadał się z Brazylią.",
+        "title": "Volley Wroclaw vs Radomka Radom on 03 Jan, 18:00 in Poland Liga Siatkowki, Women | Football.com Nigeria Live Betting",
+        "summary": "Volley Wroclaw vs Radomka Radom on 03 Jan, 18:00 in Poland Liga Siatkowki, Women | Football.com Nigeria Live Betting. This item is currently reported by Football.com; no sufficiently distinct corroborating RSS headline was available for a fuller automated brief.",
+        "body": "Volley Wroclaw vs Radomka Radom on 03 Jan, 18:00 in Poland Liga Siatkowki, Women | Football.com Nigeria Live Betting &nbsp;&nbsp; Football.com",
         "whyItMatters": "Major sports results and events shape rankings, qualification, schedules, and public attention.",
-        "source": "懂球帝",
-        "url": "https://m.dongqiudi.com/en/news/561873",
-        "publishedAt": "Thu, 31 Dec 2026 09:19:00 GMT",
+        "source": "Football.com",
+        "url": "https://www.football.com/ng/sport/volleyball/Poland/Liga_Siatkowki,_Women/Volley_Wroclaw_vs_Radomka_Radom/sr:match:72775350",
+        "publishedAt": "Fri, 01 Jan 2027 10:00:35 GMT",
         "aiSummary": false,
-        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MSmdyV3ZZdGxGdGxBZXo0R192SUpMeHZ4WUFuVVRSdTNBbFAxZFREVW1jTWZWdnRnSnU5SXZuVDVfOXh3bmdJTkZFN1pKME0?oc=5",
+        "originalDiscoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGotR0RVQUFleEtxSjFUMnBydWs0dFJCUHVkQ0Z2S2s5YXNVYUtFVnZPbkRxNDlTb2plNmR2OTJ0b0NaNTNTVTc1V0ptc2tBMmtDOVRuT2oxcUtxbG5uTVJVbEU3TTdYakQ1NW5UUk5fZ2dxT1BwYV9jbHlWOFBaUEdhRUdGakN3RE55dFRZQzNyeHhWaEEtZS1HaEdNRk5zZDRDdnBJbFR3aUJNLS1MT0xXcjBhS3MtUFVEcXZ1RkU?oc=5",
         "decoderResolved": true,
-        "summaryMethod": "article-extract",
-        "publisherUrlResolved": true,
-        "extractedTextChars": 3703,
-        "publisherTitle": "Poland to play Brazil in March friendly in Britain as PZPN says Brazil pays for the match",
-        "titleMatchScore": 1
+        "summaryMethod": "rss-cluster",
+        "publisherUrlResolved": false,
+        "coverageSources": [
+          "Football.com"
+        ]
       }
     ]
   }
